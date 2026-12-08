@@ -1,0 +1,7 @@
+bin/
+obj/
+App/
+Probe/
+*.user
+.vs/
+.claude/
