@@ -1,5 +1,9 @@
 # PowerMate Companion
 
+<p align="center">
+  <img src="docs/powermate.jpg" alt="Griffin PowerMate USB knob, brushed aluminium with the blue light glowing around its base" width="360">
+</p>
+
 A small Windows 11 tray app that brings the original **Griffin PowerMate** USB knob (the aluminium one from the 2000s, USB ID `077D:0410`) back to life. Griffin's software no longer runs on modern Windows. This app replaces it:
 
 | Gesture | Default action |
